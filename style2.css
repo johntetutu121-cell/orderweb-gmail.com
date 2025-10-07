@@ -1,0 +1,79 @@
+@media(max-width:900px){
+    .order-content div img{
+        width: 100%;
+        margin-left: -30px;
+    }
+    .order-content div h1{
+        margin-top: 1px;
+        font-size: 20px;
+    }
+    .order-content div h3{
+        font-size: 15px;
+    }
+    .order-content a button{
+        width: 50%;
+        margin-left: 25%;
+    }
+    .order-content-grid-none a button{
+        margin-left: 0;
+    }
+     .order-content-grid-none img{
+        width: 400px;
+        margin-left: -20px;
+    }
+}
+@media(max-width:550px){
+    .order-content-grid{
+        display: block;
+    }
+    .order-content button{
+        width: 90%;
+    }
+    .order-content-grid-none img{
+        width: 400px;
+        margin-left: -20px;
+    }
+    .order-content-grid-none img{
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 20px;
+}
+}
+@media(max-width:1150px){
+    .order-content-grid-none-container{
+        display: block;
+    }
+    .service-container{
+    display: block;
+    justify-items: center;
+    text-align: center;
+    margin-top: 40px;
+}
+}
+@media(max-width:760px){
+       .contact-container{
+    background: linear-gradient(to right,rgb(243, 228, 228),rgb(211, 197, 197));
+    margin: 10px;
+    border-radius: 20px;
+    justify-items: left;
+    display: block;
+}
+.form1{
+    margin-top: 50px;
+}
+.contact-content{
+    display: inline-block;
+}
+.contact-content h3{
+    display: none;
+}
+.contimg{
+    margin: 5px;
+    width: 95%;
+}
+.dark{
+    float: right;
+    margin-top: 0;
+    color: white;
+}
+}

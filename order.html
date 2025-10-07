@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+    <script type="text/javascript" src="menu.js"></script>
+    <script type="text/javascript" src="order.js"></script>
+</head>
+<body id="dark">
+     <header>
+        <nav class="navbar">
+            <logo class="logo">Order web
+              <p>@johnDesigns</p>
+            </logo>
+              <span class="barbutton" onclick="showMenu()">Ξ</span>
+              <span class="cart"><img src="pictuers/shopping-cart.png"></span>
+              <ul class="menu" id="menu">
+                <span class="remove" onclick="hideMenu()">&times;</span>
+                <p>Order menu</p>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <img src="pictuers/menuimage.jpg">
+              </ul>
+
+
+    <div class="order-pop-container">
+      <ul id="cart">
+        <h1>carted items for you<span id="cart-btn">&times;</span></h1>
+        </ul>
+      </div>
+        </nav>
+    </ul>
+  </header>
+
+
+    <section class="orderbody">
+      <ul class="type-web">
+        <span class="type-btn"><button onclick="showType()">Website Types</button><a>&triangledown;</a></span>
+        <div class="type-content" id="type-content">
+          <li><a href="#" onclick="showPage(),hideEddu(),hideBuss(),hidePort()">Eccommerce website</a></li>
+          <li><a href="#" onclick="showEddu(),hidePage(),hideBuss(),hidePort()">Educational website</a></li>
+          <li><a href="#" onclick="hideEddu(),hidePage(),showBuss(),hidePort()">Business website</a></li>
+          <li><a href="#"onclick="hideEddu(),hidePage(),hideBuss(),showPort()">Portfolio website</a></li>
+          <span class="type-span" onclick="hideType()">&times;</span>
+        </div>
+      </ul>
+      <h1>Choose a website and let us do the rest</h1>
+      <p><b>'Order web'</b>is here to help u as a client,to introduce your business online.<br>
+      Don't be left behind.</p>
+      <div class="order-container" id="eccommerce">
+         <div class="order-content">
+          <button>Eccommerce website</button>
+
+
+
+          <ul class="order-content-grid">
+          <div id="ecco-1">
+            <img src='pictuers/ecco-head.webp'>
+          </div>
+          <div>
+            <h1>Multi-Brands Or Online Retailers </h1>
+            <h3>Including new designs for you</h3>
+            <p>As a more versatile option, online retailers house items from separate vendors. This gives users the luxury of comparing products from different brands, all in one place.</p>
+            <a href="#"><button>Order Now</button></a>
+          </div>
+          </ul>
+
+
+
+
+          <ul class="order-content-grid-none-container">
+          <ul class="order-content-grid-none">
+            <img src="pictuers/1to1.webp">
+            <h1>Consumer-To-Consumer (C2C) </h1>
+            <p>The next business model is based on consumer-to-consumer transactions, with businesses having no direct involvement. It’s quite a casual scenario — think Facebook Marketplace, Amazon or eBay listings. </p>
+            <a href="#" onclick="addItem('Consusmer-To-consumer')"><button>Order Now</button></a>
+          </ul>
+
+
+
+
+          <ul class="order-content-grid-none">
+            <img src="pictuers/1to business.webp" height="280px">
+            <h1>Consumer-To-Business (C2B) </h1>
+            <p>Acting as individual entrepreneurs, consumers can offer goods or services to businesses.  
+
+Prime examples include freelance marketplaces such as Upwork or Fiverr, where users can offer their skills to businesses in need. </p>
+            <a href="#"><button>Order Now</button></a>
+          </ul><br>
+
+
+
+          </ul>
+         </div>
+      </div>
+      
+
+
+
+
+      
+      <div class="educational" id="educational">
+         <div class="order-content">
+          <button>Educational website</button>
+          <ul class="order-content-grid">
+          <div>
+            <img src="pictuers/educational 2.png">
+          </div>
+          <div>
+            <h1>Online Course Marketplaces/Platforms </h1>
+            <h3>Including new designs for you</h3>
+            <p>These sites offer a wide range of content, from formal degree programs to informal lessons, and can cater to different learning styles through multimedia, interactive elements, and personalized feedback.</p>
+            <a href="#"><button>Order Now</button></a>
+          </div>
+          </ul>
+          <ul class="order-content-grid-none-container">
+          <ul class="order-content-grid-none">
+            <img src="pictuers/educational 1.jpg">
+            <h1>Learning Management Systems (LMS):</h1>
+            <p>Software platforms used by educational institutions and businesses to manage, deliver, and track learning processes and student progress. 
+</p>
+            <a href="#"><button>Order Now</button></a>
+          </ul>
+          <ul class="order-content-grid-none">
+            <img src="pictuers/educational.jpeg" height="330px">
+            <h1>Institution websites</h1>
+            <p>Acting as individual entrepreneurs, consumers can offer goods or services to businesses.  
+
+Prime examples include freelance marketplaces such as Upwork or Fiverr, where users can offer their skills to businesses in need. </p>
+            <a href="#"><button>Order Now</button></a>
+          </ul><br>
+          </ul>
+         </div>
+         </div>
+    </section>
+
+
+
+
+
+    
+      <div class="business" id="business">
+         <div class="order-content">
+          <button>Business website</button>
+          <ul class="order-content-grid">
+          <div>
+            <img src="pictuers/buss 1.webp">
+          </div>
+          <div>
+            <h1>Business online websites</h1>
+            <h3>Ready available small business websites</h3>
+            <p>Offer your business a clean online room with the most focused business websites.Earn gain at any time online.</p>
+            <a href="#"><button>Order Now</button></a>
+          </div>
+          </ul>
+          <ul class="order-content-grid-none-container">
+          <ul class="order-content-grid-none">
+            <img src="pictuers/buss 2.webp">
+          </ul>
+          <ul class="order-content-grid-none">
+            <img src="pictuers/buss 3.webp" height="250px">
+          </ul>
+          </ul>
+         </div>
+         </div>
+    </section>
+
+
+
+
+      <div class="portfolio" id="portfolio">
+         <div class="order-content">
+          <button>Portfolio website</button>
+          <ul class="order-content-grid">
+          <div>
+            <img src="pictuers/port 1.png">
+          </div>
+          <div>
+            <h1>Express your self</h1>
+            <h3>Let people know what you are capable off online</h3>
+            <p>Create a work frame of you and get heired usign your portfolio website.</p>
+            <a href="#"><button>Order Now</button></a>
+          </div>
+          </ul>
+          <ul class="order-content-grid-none-container">
+          <ul class="order-content-grid-none">
+            <img src="pictuers/port 2.jpeg">
+          </ul>
+          </ul>
+         </div>
+         </div>
+    </section>
+
+
+
+      <section class="footer">
+      <div>
+        <h1>menu bar</h1>
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="#" class="dark" onclick="darkMode()">dark mode</a>
+      <a href="#" class="dark" onclick="lightMode()">light mode</a>
+      <p>company:@googlepublisher..</p>
+    </section>
+</body>
+</html>

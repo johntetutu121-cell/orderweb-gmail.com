@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style2.css">
+    <script type="text/javascript" src="menu.js"></script>
+    <script type="text/javascript" src="order.js"></script>
+</head>
+<body id="dark">
+      <header>
+        <nav class="navbar">
+            <logo class="logo">Order web
+              <p>@johnDesigns</p>
+            </logo>
+              <span class="barbutton" onclick="showMenu()">Ξ</span>
+              <span class="cart"><img src="pictuers/shopping-cart.png"></span>
+              <ul class="menu" id="menu">
+                <span class="remove" onclick="hideMenu()">&times;</span>
+                <p>Order menu</p>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <img src="pictuers/menuimage.jpg">
+              </ul>
+        </nav>
+    </header>
+
+
+    <section class="contactbody">
+        <h1>Contact us</h1>
+    </section>
+    <ul class="contact-container">
+        <div class="contact-content">
+            <h3>you can reach us on:</h3>
+            <li>Email Address: <p>dtech4020@gmail.com</p><p>orderweb124@gmail.com</p></li>
+            <li>Phone No:<p>0794848938</p><p>0111183893</p></li>
+        </div>
+
+        <div class="contact-content-2">
+          <h3>Send us a message</h3>
+
+        <form id="form" class="form1">
+            <table>
+              <tr>
+                <td><input type="email" id="email" placeholder="enter your email address" required></td>
+              </tr>
+              <tr>
+                <td><input type="password" id="pass" placeholder="enter password" required></td>
+              </tr>
+              <tr>
+                <td><textarea id="formtext"></textarea></td>
+              </tr>
+              <tr>
+            </table>
+            <td><input type="submit" class="submit" value="Send">
+                <input type="reset" class="submit" value="Delete"></td>
+        </form>
+        </div>
+    </ul>
+    <li class="contimg">Location:<p><img src="pictuers/location.webp"></p></li>
+      <section class="footer">
+      <div>
+        <h1>menu bar</h1>
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="#" class="dark" onclick="darkMode()">dark mode</a>
+      <a href="#" class="dark" onclick="lightMode()">light mode</a>
+      <p>company:@googlepublisher..</p>
+    </section>
+</body>
+</html>

@@ -1,0 +1,591 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    margin: 0;
+    top: 0;
+    z-index: 1000;
+    position: sticky;
+}
+.navbar{
+    height: 80px;
+    background: linear-gradient(to right,white,rgb(183, 182, 182),white);
+}
+.logo{
+    font-size: 30px;
+    font-weight: 600;
+    padding:30px;
+    color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.logo p{
+    font-size: 7px;
+    margin: 0;
+    margin-left: 100px;
+    color: black;
+}
+.barbutton{
+    font-size: 40px;
+    font-weight: 400;
+    margin: 20px;
+    float: right;
+    cursor: pointer;
+    margin-top: -30px;
+    color: black;
+}
+.cart{
+    float: right;
+    margin-top: -27px;
+    padding-right: 20px;
+}
+.cart img{
+    width: 40px;
+    border-bottom: solid red;
+}
+.cart img:hover{
+    width: 44px;
+    color: black;
+    transition: 0.4s;
+}
+.menu{
+    display: none;
+    width: 200px;
+    height: 700px;
+    margin-top: -50px;
+    border-bottom-right-radius: 20px;
+    border-top-right-radius: 20px;
+    background: linear-gradient(to right,rgb(33, 21, 21),rgb(33, 23, 23));
+}
+.remove{
+    float: right;
+    padding: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    color: white;
+}
+.remove:hover{
+    color: red;
+}
+.menu li{
+    padding: 20px;
+    justify-items: center;
+    list-style: none;
+}
+.menu li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.menu li a:hover{
+    color: black;
+    transition: 0.4s;
+    font-size: 22px;
+}
+.menu P{
+    padding-top: 30px;
+    text-align: center;
+    border-bottom: solid;
+    color: red;
+}
+.menu img{
+    width: 200px;
+    opacity: 0.7;
+    margin-left: -20px;
+    margin-top: 200px;
+    border-radius: 20px;
+}
+.indexbody{
+    height: 600px;
+    text-align: center;
+    text-shadow: 10px 10px 40px grey;
+}
+.indexbody h1{
+    margin-top: 180px;
+    font-weight: 600;
+    font-size: 30px;
+    color: red;
+}
+.indexbody h2{
+    font-size: 20px;
+    font-weight: 600;
+}
+.indexbody p{
+    padding-top: 10px;
+    color: red;
+}
+.index-btn{
+    margin-top: 200px;
+}
+.index-btn a{
+    padding: 20px;
+    text-decoration: none;
+    font-size: 20px;
+}
+.index-btn a:hover{
+    text-decoration: underline black;
+    color: grey;
+    transition: 0.4s;
+}
+.index-btn p{
+    font-size: 10px;
+    color: black;
+}
+.footer{
+    height: 150px;
+    background: linear-gradient(to top,rgb(46, 36, 36));
+    margin-top: -10px;
+}
+.footer h1{
+    font-size: 18px;
+    padding-top: 40px;
+    padding-left: 20px;
+}
+.footer a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 15px;
+    color: white;
+}
+.footer p{
+    text-align: center;
+    color: white;
+}
+
+
+
+/*order style*/
+
+
+.type-btn button{
+    border-radius: 20px;
+    width: 200px;
+    border: none;
+    cursor: pointer;
+    height: 30px;
+    background: rgb(226, 214, 214);
+}
+.type-btn a{
+    font-size: 50px;
+}
+.type-btn button:hover{
+    background: rgb(149, 140, 140);
+    transition: 0.4s;
+}
+.type-content{
+    position: absolute;
+    width: 250px;
+    height: 350px;
+    background: rgb(31, 21, 21);
+    border-radius: 20px;
+    justify-items: center;
+    margin-top: 5px;
+    display: none;
+    margin-left: -10px;
+}
+.type-content li{
+    list-style: none;
+    padding: 20px;
+}
+.type-content li a{
+    text-decoration: none;
+    color: white;
+}
+.type-content li a:hover{
+    color: red;
+    transition: 0.4s;
+    font-size: 17px;
+}
+.type-span{
+    color: white;
+    cursor: pointer;
+    font-size: 30px;
+    float: right;
+    margin-right: 110px;
+    margin-top: 10px;
+}
+.type-span:hover{
+    color: red;
+}
+.orderbody h1{
+    text-align: center;
+    color: red;
+    font-weight: 600;
+    margin-top: 50px;
+}
+.orderbody p{
+    font-size: 15px;
+    text-align: center;
+}
+.orderbody p b{
+    color: red;
+}
+.order-content{
+    margin-top: 100px;
+}
+.order-content-grid{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.order-content-grid p{
+    text-align: center;
+}
+.order-content button{
+    border: none;
+    width: 50%;
+    height: 30px;
+    border-radius: 20px;
+    margin: 20px;
+    color: white;
+    font-size: 20px;
+    box-shadow: 10px 10px 35px black;
+    background: linear-gradient(to right,rgb(44, 30, 30),rgb(135, 122, 122));
+}
+.order-content div img{
+    width: 100%;
+    opacity: 2;
+    border-radius: 20px;
+    border-color: black;
+    box-shadow: 10px 10px 35px black;
+}
+.order-content div img:hover{
+    width: 102%;
+    transition: 0.4s;
+}
+.order-content div h1{
+    text-align: center;
+    color: red;
+}
+.order-content div h3{
+    text-align: center;
+}
+.order-content a button{
+    background: red;
+    margin-left: 35%;
+    width: 25%;
+    font-size: 15px;
+    box-shadow: none;
+}
+.order-content a button:hover{
+    background: rgb(180, 123, 123);
+    transition: 0.4s;
+}
+.order-content div h1 b{
+    color: green;
+}
+.order-content-grid-none-container{
+   background: linear-gradient(to right,rgb(173, 165, 165),rgb(190, 180, 180));
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+.order-content-grid-none{
+    text-align: center;
+    padding: 30px;
+}
+.order-content-grid-none img{
+    width: 500px;
+    margin-top: 20px;
+    border-radius: 20px;
+    margin: 0;
+}
+.order-content-grid-none h1 b{
+    color: green;
+}
+.order-content-grid-none a button{
+    margin-left: 0;
+    width: 30%;
+}
+.educational{
+    display: none;
+}
+.business{
+    display: none;
+}
+.portfolio{
+    display: none;
+}
+
+
+.order-pop-conatiner{
+    justify-content: center;
+}
+#cart{
+    height: 400px;
+    background: rgb(235, 218, 218);
+    border-radius: 20px;
+    width: 370px;
+    margin: 40px;
+    position: absolute;
+    display: none;
+}
+#cart h1{
+    border-bottom: solid;
+    text-align: center;
+    color: red;
+    font-size: 15px;
+}
+#cart-btn{
+    float: right;
+    margin-right: 20px;
+    font-size: 30px;
+    margin-top: -10px;
+    color: black;
+}
+#cart-btn:hover{
+    color: red;
+}
+
+
+
+
+
+
+/*service style*/
+
+.servicebody{
+    background-image: url(pictuers/services.jpg);
+    margin: 10px;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    margin-top: -40px;
+}
+.servicebody h1{
+    color: white;
+    font-weight: 600;
+    font-size: 60px;
+    text-align: center;
+    padding-top: 100px;
+}
+.service-first-text{
+    text-align: center;
+    padding-top: 20px;
+}
+.service-first-text h3{
+    color: red;
+    font-size: 30px;
+    font-weight: 600;
+}
+.service-first-text p{
+    font-weight: 600;
+}
+.service-first-text h4{
+    font-size: 20px;
+}
+.service-first-text h4 b{
+    color: red;
+}
+.service-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    text-align: center;
+    margin-top: 40px;
+}
+.service-content{
+    width: 350px;
+    margin: 10px;
+    height: 400px;
+    background: linear-gradient(to top,rgb(206, 182, 182),rgb(232, 219, 219));
+    border-radius: 20px;
+    box-shadow: 10px 10px 35px black;
+}
+.service-content:hover{
+    width: 380px;
+    height: 410px;
+    transition: 0.4s;
+}
+.service-content h1{
+    border-bottom: solid 2px red;
+    font-size: 20px;
+    padding: 10px;
+}
+.service-content p{
+    padding-top: 10px;
+    font-size: 15px;
+}
+.service-content img{
+    width: 340px;
+    height: 200px;
+    border-radius: 20px;
+}
+.last-text h5{
+    text-align: center;
+    font-size: 20px;
+    color: red;
+    font-weight: 600;
+    padding-top: 50px;
+}
+
+/*dark button*/
+
+.dark{
+    float: right;
+    margin-top: -35px;
+    color: white;
+}
+
+
+
+/*contact css*/
+.contactbody h1{
+    text-align: center;
+    font-size: 40px;
+    color: red;
+    padding: 20px;
+}
+.contact-container{
+    background: linear-gradient(to right,rgb(243, 228, 228),rgb(211, 197, 197));
+    margin: 10px;
+    border-radius: 20px;
+    justify-items: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.contact-content h3{
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+}
+.contact-content li{
+    margin-left: 30px;
+    font-weight: 600;
+    padding: 20px;
+    color: red;
+}
+.contact-content li p{
+    font-weight: 100;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+}
+.contimg{
+    width: 100%;
+    margin: 10px;
+    border-radius: 20px;
+    justify-items: center;
+    text-align: center;
+    list-style: none;
+    font-size: 20px;
+    color: red;
+    margin-bottom: 300px;
+}
+.contimg img{
+    width: 100%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 35px black;
+}
+.form1 table input{
+    margin-bottom: 20px;
+    width: 200px;
+    border: none;
+    border-bottom: solid;
+    color: red;
+    background: transparent;
+}
+textarea{
+    width: 300px;
+    border: none;
+    border-radius: 20px;
+    margin-left: -30px;
+    height: 100px;
+}
+.submit{
+    border: none;
+    background: transparent;
+    width: 90px;
+    height: 30px;
+    margin-right: 30px;
+    margin-top: 30px;
+    border-bottom: solid;
+    margin-bottom: 40px;
+}
+.submit:hover{
+    color: red;
+    transition: 0.4s;
+    font-size: 16px;
+}
+
+
+
+/*popup*/
+
+.sign{
+    justify-items: center;
+}
+#sign{
+    width: 400px;
+    position: absolute;
+    background: linear-gradient(to right,white,rgb(183, 182, 182),white);
+    border-radius: 20px;
+    height: 350px;
+    margin-top: -100px;
+    display: none;
+}
+#sign h2{
+    font-size: 25px;
+    color: white;
+    border-bottom: solid;
+}
+#sign input{
+    margin-top: 30px;
+    border: none;
+    height: 30px;
+    border-bottom: solid;
+    background: transparent;
+}
+#submit{
+    margin-top: 30px;
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    background: linear-gradient(to right,white,grey);
+}
+#submit:hover{
+    color: black;
+    font-size: large;
+    transition: 0.4s;
+}
+#span{
+    float: right;
+    font-size: 30px;
+    color: black;
+    margin-right: 20px;
+    cursor: pointer;
+}
+#span:hover{
+    color: red;
+    transition: 0.4s;
+}
+
+.register{
+    justify-items: center;
+}
+#register{
+    width: 400px;
+    position: absolute;
+    background: linear-gradient(to right,white,rgb(183, 182, 182),white);
+    border-radius: 20px;
+    height: 450px;
+    margin-top: -200px;
+    display: none;
+}
+#register input{
+    margin-top: 30px;
+    border: none;
+    height: 30px;
+    border-bottom: solid;
+    background: transparent;
+}
+#register h2{
+    font-size: 25px;
+    color: white;
+    border-bottom: solid;
+}
+#register h2 b{
+    color: black;
+}

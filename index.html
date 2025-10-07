@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="style2.css">
+    <script type="text/javascript" src="menu.js"></script>
+    <script type="text/javascript" src="order.js"></script>
+</head>
+<body id="dark">
+    <header>
+        <nav class="navbar">
+            <logo class="logo">Order web
+              <p>@johnDesigns</p>
+            </logo>
+              <span class="barbutton" onclick="showMenu()">Ξ</span>
+              <span class="cart"><img src="pictuers/shopping-cart.png"></span>
+              <ul class="menu" id="menu">
+                <span class="remove" onclick="hideMenu()">&times;</span>
+                <p>Order menu</p>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <img src="pictuers/menuimage.jpg">
+              </ul>
+        </nav>
+    </header>
+    <section class="indexbody">
+      <h1>Need for a Website</h1>
+      <h2>we got u coverd with our best dsigns of websites</h2>
+      <p>Interact with us and get your website done and ready online.</p>
+
+
+
+
+
+
+      <ul class="sign">
+          <form id="sign">
+            <h2>sign-in<span id="span" onclick="hidePop()">&times;</span></h2>
+            <input type="email" id="email" placeholder="Enter your email address" required><br>
+            <input type="password" id="pass" placeholder="Enter password" required><br>
+            <input id="submit" type="submit" value="submit">
+          </form>
+      </ul>
+
+
+
+      <ul class="register">
+          <form id="register">
+            <h2>Register at <b>'Oreder web</b><span id="span" onclick="hideRegister()">&times;</span></h2>
+            <input type="email" id="email" placeholder="Enter your email address" required><br>
+            <input type="text" id="user" placeholder="sirname" required><br>
+            <input type="password" id="pass" placeholder="Enter password" required><br>
+            <input type="password" id="con" placeholder="confirm password" required><br>
+            <input id="submit" type="submit" value="submit">
+            <input id="submit" type="reset" value="reset">
+          </form>
+      </ul>
+
+
+
+
+      <ul class="index-btn">
+      <a href="#" onclick="showPop(),hideRegister()">Sign-in</a>
+      <a href="#" onclick="showRegister(),hidePop()">Register</a>
+      <p>sign-in/register to continue</p>
+      </ul>
+    </section>
+    <section class="footer">
+      <div>
+        <h1>menu bar</h1>
+        <a href="index.html">Home</a>
+        <a href="service.html">Services</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="#" class="dark" onclick="darkMode()">dark mode</a>
+      <a href="#" class="dark" onclick="lightMode()">light mode</a>
+      <p>company:@googlepublisher..</p>
+    </section>
+</body>
+</html>
